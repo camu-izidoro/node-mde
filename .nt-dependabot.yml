@@ -18,3 +18,4 @@ required_checks:
 reviewers:
   fiscal: []
   engineering: []
+test_command: "npx mocha test/zeroPad.test.js test/data.test.js test/gzip.test.js test/xml.test.js 'test/*-validator.test.js'"
