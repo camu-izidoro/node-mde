@@ -1,0 +1,20 @@
+version: 1
+mode: draft-pr            # dry-run | draft-pr | pr
+require_human_approval: true
+never_auto_merge: true
+allowed_paths:
+  - src/**
+  - test/**
+denied_paths:
+  - src/util/certificado.js
+  - src/util/assinatura.js
+  - src/env/ca.js
+  - .github/workflows/**
+  - certs/**
+max_files_changed: 12
+max_diff_lines: 800
+required_checks:
+  - unit-tests
+reviewers:
+  fiscal: []
+  engineering: []
